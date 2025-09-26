@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/User/Desktop/Stack class",
+      "program": "c:/Users/User/Desktop/Stack class/build/Debug/outDebug",
+      "MIMode": "g++",
+      "miDebuggerPath": "g++",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for g++",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
